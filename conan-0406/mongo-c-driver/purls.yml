@@ -1,2 +1,2 @@
 - pkg:conan/mongo-c-driver@1.30.11
-- pkg:conan/mongo-c-driver@2.5.10
+- pkg:conan/mongo-c-driver@2.6.0
