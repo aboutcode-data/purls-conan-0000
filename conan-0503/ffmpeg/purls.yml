@@ -1,3 +1,4 @@
 - pkg:conan/ffmpeg@7.1.5
 - pkg:conan/ffmpeg@8.1.2
 - pkg:conan/ffmpeg@9.0.2
+- pkg:conan/ffmpeg@9.1
