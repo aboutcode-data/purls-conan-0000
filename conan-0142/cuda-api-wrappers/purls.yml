@@ -1,1 +1,2 @@
 - pkg:conan/cuda-api-wrappers@0.8.2
+- pkg:conan/cuda-api-wrappers@0.9.0
