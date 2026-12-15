@@ -1,1 +1,2 @@
 - pkg:conan/libcurl@8.23.0
+- pkg:conan/libcurl@8.24.0
