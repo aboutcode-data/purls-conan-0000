@@ -6,3 +6,4 @@
 - pkg:conan/arduinojson@6.21.4
 - pkg:conan/arduinojson@7.0.1
 - pkg:conan/arduinojson@7.4.2
+- pkg:conan/arduinojson@7.4.3
