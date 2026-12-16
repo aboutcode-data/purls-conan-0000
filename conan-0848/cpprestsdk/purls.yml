@@ -1,2 +1,2 @@
 - pkg:conan/cpprestsdk@2.10.19
-- pkg:conan/cpprestsdk@2.10.21%2Bcpprest-lts
+- pkg:conan/cpprestsdk@2.10.22%2Bcpprest-lts
