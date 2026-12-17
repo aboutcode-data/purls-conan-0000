@@ -1,2 +1,3 @@
+- pkg:conan/nanoarrow@0.10.0
 - pkg:conan/nanoarrow@0.7.0
 - pkg:conan/nanoarrow@0.9.0
