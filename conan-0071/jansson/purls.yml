@@ -1,3 +1,4 @@
 - pkg:conan/jansson@2.12
 - pkg:conan/jansson@2.13.1
 - pkg:conan/jansson@2.14
+- pkg:conan/jansson@2.15.1
