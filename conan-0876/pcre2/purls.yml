@@ -3,3 +3,4 @@
 - pkg:conan/pcre2@10.47
 - pkg:conan/pcre2@10.48
 - pkg:conan/pcre2@10.49
+- pkg:conan/pcre2@10.50
