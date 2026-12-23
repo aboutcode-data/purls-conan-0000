@@ -1,1 +1,2 @@
 - pkg:conan/libnghttp2@1.68.1
+- pkg:conan/libnghttp2@1.72.0
