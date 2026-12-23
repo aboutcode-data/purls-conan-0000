@@ -3,3 +3,4 @@
 - pkg:conan/simdjson@5.0.5
 - pkg:conan/simdjson@5.1.1
 - pkg:conan/simdjson@5.4.1
+- pkg:conan/simdjson@5.5.0
