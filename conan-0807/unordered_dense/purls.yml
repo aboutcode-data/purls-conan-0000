@@ -20,3 +20,4 @@
 - pkg:conan/unordered_dense@5.0.1
 - pkg:conan/unordered_dense@5.2.0
 - pkg:conan/unordered_dense@5.4.0
+- pkg:conan/unordered_dense@5.5.0
