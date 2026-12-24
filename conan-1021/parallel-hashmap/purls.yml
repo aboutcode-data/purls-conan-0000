@@ -10,3 +10,4 @@
 - pkg:conan/parallel-hashmap@1.4.0
 - pkg:conan/parallel-hashmap@1.4.1
 - pkg:conan/parallel-hashmap@2.0.0
+- pkg:conan/parallel-hashmap@2.1.0
